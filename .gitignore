@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+data/staging/
+data/target/
+logs/
+*.db
+.venv/
